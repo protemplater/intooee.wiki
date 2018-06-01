@@ -1,2 +1,2 @@
 # Synopsis
-Forms simplifies user data input aggregation
+Forms simplify user data input aggregation
